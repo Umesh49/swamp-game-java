@@ -1,0 +1,10 @@
+*.class
+*.jar
+*.dat
+*.save
+bin/
+out/
+.classpath
+.project
+.settings/
+.DS_Store
